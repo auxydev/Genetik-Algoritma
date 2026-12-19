@@ -1,0 +1,976 @@
+{
+ "algoritma": "Elitizimsiz GA",
+ "ayarlar": {
+  "populasyon": 15,
+  "nesil": 100,
+  "elit": 0,
+  "turnuva": 5,
+  "caprazlama": 15.0,
+  "sira_mutasyonu": 0.5,
+  "parca_mutasyonu": 0.04,
+  "tohum": 10,
+  "dogruyu_bulunca_dur": true
+ },
+ "gecmis": [
+  {
+   "nesil": 0,
+   "en_iyi": 56.36,
+   "ortalama": 33.82,
+   "en_kotu": 10.61,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     2,
+     0,
+     6,
+     3,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "durumlar": [
+    "uyumsuz",
+    "uyumsuz",
+    "uyumsuz",
+    "uyumsuz",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 4,
+    "oturan_parca": 2
+   }
+  },
+  {
+   "nesil": 1,
+   "en_iyi": 56.36,
+   "ortalama": 46.46,
+   "en_kotu": 31.52,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     2,
+     0,
+     6,
+     3,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "durumlar": [
+    "uyumsuz",
+    "uyumsuz",
+    "uyumsuz",
+    "uyumsuz",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 4,
+    "oturan_parca": 2
+   }
+  },
+  {
+   "nesil": 2,
+   "en_iyi": 69.7,
+   "ortalama": 53.07,
+   "en_kotu": 38.48,
+   "yukseldi": true,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     6,
+     0,
+     2,
+     8,
+     3,
+     7
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 5,
+    "oturan_parca": 5
+   }
+  },
+  {
+   "nesil": 3,
+   "en_iyi": 73.33,
+   "ortalama": 61.35,
+   "en_kotu": 42.73,
+   "yukseldi": true,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     6,
+     0,
+     2,
+     3,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 5,
+    "oturan_parca": 5
+   }
+  },
+  {
+   "nesil": 4,
+   "en_iyi": 73.33,
+   "ortalama": 65.17,
+   "en_kotu": 51.52,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     0,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 5,
+    "oturan_parca": 5
+   }
+  },
+  {
+   "nesil": 5,
+   "en_iyi": 83.33,
+   "ortalama": 61.56,
+   "en_kotu": 52.12,
+   "yukseldi": true,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     0,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 7,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 6,
+   "en_iyi": 83.33,
+   "ortalama": 66.89,
+   "en_kotu": 42.12,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     0,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 7,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 7,
+   "en_iyi": 83.03,
+   "ortalama": 77.37,
+   "en_kotu": 62.42,
+   "yukseldi": false,
+   "dustu": true,
+   "birey": {
+    "sira": [
+     1,
+     5,
+     4,
+     0,
+     6,
+     3,
+     2,
+     8,
+     7
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 8,
+   "en_iyi": 83.03,
+   "ortalama": 78.38,
+   "en_kotu": 58.79,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     0,
+     6,
+     3,
+     2,
+     8,
+     7
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 9,
+   "en_iyi": 83.03,
+   "ortalama": 72.89,
+   "en_kotu": 52.12,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     8,
+     7
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 10,
+   "en_iyi": 83.03,
+   "ortalama": 75.29,
+   "en_kotu": 62.12,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     0,
+     6,
+     3,
+     2,
+     8,
+     7
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 11,
+   "en_iyi": 83.03,
+   "ortalama": 78.32,
+   "en_kotu": 52.12,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     8,
+     7
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 10,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 12,
+   "en_iyi": 86.67,
+   "ortalama": 78.04,
+   "en_kotu": 66.36,
+   "yukseldi": true,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     5,
+     0,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 13,
+   "en_iyi": 86.67,
+   "ortalama": 76.71,
+   "en_kotu": 58.18,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 14,
+   "en_iyi": 86.67,
+   "ortalama": 78.22,
+   "en_kotu": 58.48,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 15,
+   "en_iyi": 86.67,
+   "ortalama": 78.57,
+   "en_kotu": 69.09,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 16,
+   "en_iyi": 86.67,
+   "ortalama": 77.7,
+   "en_kotu": 44.85,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 17,
+   "en_iyi": 86.67,
+   "ortalama": 75.82,
+   "en_kotu": 52.12,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     2,
+     3,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 18,
+   "en_iyi": 86.67,
+   "ortalama": 81.45,
+   "en_kotu": 63.03,
+   "yukseldi": false,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "oturdu",
+    "oturdu",
+    "uyumsuz",
+    "uyumsuz"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 8,
+    "oturan_parca": 6
+   }
+  },
+  {
+   "nesil": 19,
+   "en_iyi": 100.0,
+   "ortalama": 77.01,
+   "en_kotu": 55.76,
+   "yukseldi": true,
+   "dustu": false,
+   "birey": {
+    "sira": [
+     1,
+     4,
+     0,
+     5,
+     6,
+     3,
+     2,
+     7,
+     8
+    ],
+    "secim": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "durumlar": [
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu",
+    "oturdu"
+   ],
+   "ayrintilar": {
+    "kural": 11,
+    "dogru_parca": 9,
+    "oturan_parca": 9
+   }
+  }
+ ]
+}
